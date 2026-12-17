@@ -1,6 +1,6 @@
-# HireMoKo
+# whATSnext
 
-Applying for an entry-level job shouldn't require 5 years of experience, a 2x2 ID picture, or fighting with broken Word margins. **HireMoKo** is a single-file, browser-based Harvard resume builder designed for clean, recruiter-approved single-page resumes.
+Applying for an entry-level job shouldn't require 5 years of experience, a 2x2 ID picture, or fighting with broken Word margins. **whATSnext** is a single-file, browser-based Harvard resume builder designed for clean, recruiter-approved single-page resumes.
 
 ## Features
 
@@ -10,7 +10,8 @@ Applying for an entry-level job shouldn't require 5 years of experience, a 2x2 I
 - **Section Templates**: Education, Experience, Projects & Leadership, Skills (tag input), Summary, Bullets Only, Simple List, and Two-Column List.
 - **Local-First & Multi-Version**: Everything is stored locally in `localStorage` with multiple resume profiles, Undo/Redo, and JSON export/import.
 - **PDF & DOCX Export**: Print-ready vector PDF export (`Ctrl/Cmd+P`) and client-side `.docx` download.
-- **Dark & Light Mode**: Monochrome NothingOS-inspired UI with a `DARK | LIGHT` toggle.
+- **Selectable Interface Style**: Choose the default Nothing OS look or a familiar Microsoft Word-inspired interface. The Nothing OS style remains the default.
+- **Dark & Light Mode**: Switch color mode independently with the `DARK | LIGHT` toggle.
 
 ## Usage
 

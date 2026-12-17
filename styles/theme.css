@@ -51,6 +51,64 @@
   --text-secondary: #636366;
 }
 
+[data-ui-theme="word"] {
+  --accent-signal: #185ABD;
+  --border-focus: #185ABD;
+  --font-dot: 'Segoe UI', Arial, sans-serif;
+  --font-ui: 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'Consolas', 'Courier New', monospace;
+}
+
+[data-theme="dark"][data-ui-theme="word"] {
+  --bg-canvas: #252525;
+  --bg-panel: #303030;
+  --bg-input: #3A3A3A;
+  --dot-color: transparent;
+  --border-hairline: #4B4B4B;
+  --accent-invert-bg: #185ABD;
+  --accent-invert-fg: #FFFFFF;
+  --text-primary: #F3F3F3;
+  --text-secondary: #C4C4C4;
+}
+
+[data-theme="light"][data-ui-theme="word"] {
+  --bg-canvas: #F3F5F8;
+  --bg-panel: #FFFFFF;
+  --bg-input: #F7F8FA;
+  --dot-color: transparent;
+  --border-hairline: #D1D5DB;
+  --accent-invert-bg: #185ABD;
+  --accent-invert-fg: #FFFFFF;
+  --text-primary: #242424;
+  --text-secondary: #616161;
+}
+
+[data-ui-theme="word"] .workspace-canvas {
+  background-image: none;
+}
+[data-ui-theme="word"] .font-dot {
+  text-transform: none;
+  letter-spacing: -0.01em;
+}
+[data-ui-theme="word"] .nos-panel,
+[data-ui-theme="word"] .nos-card,
+[data-ui-theme="word"] .nos-subcard,
+[data-ui-theme="word"] .nos-modal {
+  border-radius: 4px;
+}
+[data-ui-theme="word"] .nos-divider {
+  border-style: solid;
+}
+[data-ui-theme="word"] .nos-btn,
+[data-ui-theme="word"] .nos-btn-ghost,
+[data-ui-theme="word"] .nos-btn-active,
+[data-ui-theme="word"] .nos-btn-signal {
+  border-radius: 4px;
+}
+[data-ui-theme="word"] .nos-pill-group {
+  border-radius: 5px;
+}
+
 .workspace-canvas {
   background-color: var(--bg-canvas);
   background-image: radial-gradient(var(--dot-color) 1px, transparent 1px);
