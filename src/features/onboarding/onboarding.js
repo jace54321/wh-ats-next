@@ -68,7 +68,7 @@ export function openCoffeeModal(afterExport = false, exportType = 'PDF') {
   if (titleEl) {
     titleEl.textContent = afterExport
       ? `${exportType} exported \u2014 0 warnings!`
-      : 'Fuel HireMoKo';
+      : 'Fuel whATSnext';
   }
   if (subEl) subEl.textContent = quip.cmd;
   if (quipEl) quipEl.textContent = quip.body;
@@ -130,7 +130,7 @@ export function closeCoffeeModal() {
 }
 
 /**
- * HireMoKo Welcome Overlay (First-Visit Landing Modal)
+ * whATSnext Welcome Overlay (First-Visit Landing Modal)
  */
 export function initWelcomeModal() {
   let seen = false;

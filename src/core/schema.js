@@ -4,6 +4,7 @@ export const LEGACY_STORAGE_KEY = 'harvard_resume_builder_v1';
 export const PROFILES_STORAGE_KEY = 'harvard_resume_profiles_v2';
 export const COFFEE_MUTE_KEY = 'harvard_resume_coffee_muted_v1';
 export const THEME_STORAGE_KEY = 'harvard_resume_theme_v1';
+export const UI_THEME_STORAGE_KEY = 'harvard_resume_ui_theme_v1';
 export const WELCOME_SEEN_KEY = 'hiremoko_welcome_seen_v1';
 export const TOUR_SEEN_KEY = 'hiremoko_tour_seen_v1';
 

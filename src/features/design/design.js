@@ -1,6 +1,6 @@
 import { uid, clone, escapeHTML, normalizeHref, formatInlineText, clampNum, showToast, copyTextFallback } from '../../core/utils.js';
 import {
-  COFFEE_MUTE_KEY, THEME_STORAGE_KEY, WELCOME_SEEN_KEY, TOUR_SEEN_KEY,
+  COFFEE_MUTE_KEY, THEME_STORAGE_KEY, UI_THEME_STORAGE_KEY, WELCOME_SEEN_KEY, TOUR_SEEN_KEY,
   PAPER_SIZES, MONTHS, ACTION_VERBS, SECTION_TEMPLATES, DEFAULT_STYLES, DEFAULT_PHOTO, PHOTO_SPECS,
   SAMPLE_DATA, createBlankResumeData, validateAndMigrateResumeData
 } from '../../core/schema.js';
@@ -10,13 +10,21 @@ import {
 } from '../../core/state.js';
 
 let currentTheme = 'dark';
+let currentUiTheme = 'nothing';
 
 export function initTheme() {
   try {
     const saved = localStorage.getItem(THEME_STORAGE_KEY);
-    setTheme(saved === 'light' ? 'light' : 'dark', false);
+    setTheme(saved === 'dark' ? 'dark' : 'light', false);
   } catch (e) {
-    setTheme('dark', false);
+    setTheme('light', false);
+  }
+
+  try {
+    const savedUiTheme = localStorage.getItem(UI_THEME_STORAGE_KEY);
+    setUiTheme(savedUiTheme === 'word' ? 'word' : 'nothing', false);
+  } catch (e) {
+    setUiTheme('nothing', false);
   }
 }
 
@@ -35,6 +43,26 @@ export function syncThemeButtons() {
   if (darkBtn && lightBtn) {
     darkBtn.className = `px-2 py-1 rounded-full font-medium transition ${currentTheme === 'dark' ? 'nos-btn-active' : 'nos-btn-ghost'}`;
     lightBtn.className = `px-2 py-1 rounded-full font-medium transition ${currentTheme === 'light' ? 'nos-btn-active' : 'nos-btn-ghost'}`;
+  }
+}
+
+export function setUiTheme(theme, persist = true) {
+  currentUiTheme = theme === 'word' ? 'word' : 'nothing';
+  document.documentElement.setAttribute('data-ui-theme', currentUiTheme);
+  if (persist) {
+    try { localStorage.setItem(UI_THEME_STORAGE_KEY, currentUiTheme); } catch (e) {}
+  }
+  syncUiThemeButtons();
+}
+
+function syncUiThemeButtons() {
+  const nothingBtn = document.getElementById('ui-theme-btn-nothing');
+  const wordBtn = document.getElementById('ui-theme-btn-word');
+  if (nothingBtn && wordBtn) {
+    nothingBtn.className = `px-2 py-1 rounded-full font-medium transition ${currentUiTheme === 'nothing' ? 'nos-btn-active' : 'nos-btn-ghost'}`;
+    wordBtn.className = `px-2 py-1 rounded-full font-medium transition ${currentUiTheme === 'word' ? 'nos-btn-active' : 'nos-btn-ghost'}`;
+    nothingBtn.setAttribute('aria-pressed', String(currentUiTheme === 'nothing'));
+    wordBtn.setAttribute('aria-pressed', String(currentUiTheme === 'word'));
   }
 }
 

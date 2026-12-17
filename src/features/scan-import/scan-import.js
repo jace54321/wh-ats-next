@@ -9,7 +9,7 @@ import {
   scheduleTypingSnapshot, flushTypingSnapshot, updateUndoRedoButtons
 } from '../../core/state.js';
 
-export const AI_EXTRACTION_PROMPT = `Extract and convert my resume into a single valid JSON object matching this exact HireMoKo schema. Output ONLY raw JSON (no commentary).
+export const AI_EXTRACTION_PROMPT = `Extract and convert my resume into a single valid JSON object matching this exact whATSnext schema. Output ONLY raw JSON (no commentary).
 
 Schema:
 {
@@ -125,7 +125,7 @@ export function setImportModalView(view = 'chooser') {
       subEl.textContent = 'Extract/tailor with ChatGPT, Claude, or Gemini, or load a saved .json file.';
     } else {
       titleEl.textContent = 'Scan or Import Resume';
-      subEl.textContent = 'Choose how you want to bring an existing resume into HireMoKo.';
+      subEl.textContent = 'Choose how you want to bring an existing resume into whATSnext.';
     }
   }
 }

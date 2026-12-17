@@ -1,5 +1,5 @@
 /**
- * HireMoKo Application Entrypoint (Vertical Slice ES Module Orchestrator)
+ * whATSnext Application Entrypoint (Vertical Slice ES Module Orchestrator)
  */
 import { registerUndoChecker } from './core/utils.js';
 import {
@@ -26,6 +26,7 @@ import {
 import {
   initTheme,
   setTheme,
+  setUiTheme,
   getPaperSpec,
   setPaperSize,
   applyStyles,
@@ -225,6 +226,7 @@ Object.assign(window, {
   closeClearModal,
   confirmClearAll,
   setTheme,
+  setUiTheme,
   setPaperSize,
   updateStyleSetting,
   applyDensityPreset,

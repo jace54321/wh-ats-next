@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light" data-ui-theme="nothing">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HireMoKo — 1-Page Harvard Resume Builder</title>
+  <title>whATSnext — 1-Page Harvard Resume Builder</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Doto/Silkscreen (NothingOS dot-matrix), Inter (UI), JetBrains Mono (telemetry), EB Garamond (resume sheet) -->
@@ -22,12 +22,12 @@
   <header class="no-print px-3 pt-2.5 pb-1 shrink-0 z-40">
     <div class="nos-panel rounded-md px-3.5 py-2 flex flex-wrap items-center justify-between gap-2.5">
       <div class="flex items-center gap-2.5 min-w-0">
-        <button type="button" onclick="openWelcomeModal()" title="About HireMoKo" class="flex items-center gap-2.5 text-left group">
+        <button type="button" onclick="openWelcomeModal()" title="About whATSnext" class="flex items-center gap-2.5 text-left group">
           <div class="w-8 h-8 rounded-[5px] flex items-center justify-center text-white font-dot font-bold text-xs shrink-0" style="background-color: var(--accent-signal);">
-            HM
+            WN
           </div>
           <div class="flex items-center gap-2 flex-wrap min-w-0">
-            <h1 class="font-dot text-sm font-bold nos-text group-hover:underline">HireMoKo</h1>
+            <h1 class="font-ui text-sm font-bold nos-text group-hover:underline">whATSnext</h1>
             <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full font-telemetry text-[10px] nos-muted border border-[var(--border-hairline)]">
               HARVARD FORMAT
             </span>
@@ -65,6 +65,12 @@
         <div id="page-status-badge" class="nos-btn flex items-center gap-1.5 px-2.5 py-1 font-telemetry text-[11px] font-medium">
           <span class="nos-dot-signal"></span>
           <span id="page-status-text">FITS 1 PAGE</span>
+        </div>
+
+        <!-- Interface Style -->
+        <div class="nos-pill-group flex items-center p-0.5 font-telemetry text-[11px]" role="group" aria-label="Interface style">
+          <button type="button" id="ui-theme-btn-nothing" onclick="setUiTheme('nothing')" aria-pressed="true" title="Nothing OS style" class="px-2 py-1 rounded-full font-medium transition">NOTHING OS</button>
+          <button type="button" id="ui-theme-btn-word" onclick="setUiTheme('word')" aria-pressed="false" title="Microsoft Word-inspired style" class="px-2 py-1 rounded-full font-medium transition">WORD</button>
         </div>
 
         <!-- Dark / Light Mode Toggle -->
@@ -108,7 +114,7 @@
         </button>
 
         <!-- Buy Me a Coffee & About -->
-        <button type="button" onclick="openWelcomeModal()" title="About HireMoKo" class="nos-btn px-2.5 py-1.5 font-telemetry text-[11px] font-medium">
+        <button type="button" onclick="openWelcomeModal()" title="About whATSnext" class="nos-btn px-2.5 py-1.5 font-telemetry text-[11px] font-medium">
           ?
         </button>
         <button type="button" onclick="openCoffeeModal(false)" title="Support the developer — npm install --save caffeine" class="nos-btn px-2.5 py-1.5 text-xs font-medium flex items-center gap-1.5">
@@ -533,18 +539,18 @@
     </section>
   </main>
 
-  <!-- HireMoKo First-Visit Welcome Overlay -->
+  <!-- whATSnext First-Visit Welcome Overlay -->
   <div id="welcome-modal" class="no-print hidden fixed inset-0 z-50 nos-modal-backdrop flex items-center justify-center p-4">
     <div class="nos-modal max-w-xl w-full p-5 sm:p-6 space-y-4">
       <div class="flex items-start justify-between gap-3 pb-3 border-b nos-divider">
         <div class="flex items-center gap-2.5">
           <div class="w-9 h-9 rounded-[5px] flex items-center justify-center text-white font-dot font-bold text-xs shrink-0" style="background-color: var(--accent-signal);">
-            HM
+            WN
           </div>
           <div>
             <div class="flex items-center gap-2">
               <span class="nos-dot-signal"></span>
-              <span class="font-dot text-[11px] nos-muted">HIREMOKO &middot; HARVARD FORMAT</span>
+              <span class="font-dot text-[11px] nos-muted">whATSnext &middot; HARVARD FORMAT</span>
             </div>
             <h2 class="font-dot text-base sm:text-lg font-bold nos-text mt-0.5 leading-snug">
               Clean 1-Page Resumes. Zero Word Margin Pain.
@@ -671,7 +677,7 @@
               <h3 id="import-modal-title" class="font-dot text-sm font-bold nos-text">Scan or Import Resume</h3>
             </div>
             <p id="import-modal-subtitle" class="text-xs nos-muted mt-1">
-              Choose how you want to bring an existing resume into HireMoKo.
+              Choose how you want to bring an existing resume into whATSnext.
             </p>
           </div>
         </div>

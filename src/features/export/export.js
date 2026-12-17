@@ -540,7 +540,7 @@ export async function confirmPdfDownload() {
   try {
     const doc = pendingExportPdfDoc || buildVectorPdfDoc(await loadJsPdfLazy());
     const paper = appHooks.getPaperSpec();
-    const cleanName = (appState.resumeData.header.name || 'HireMoKo').trim().replace(/[^a-zA-Z0-9_-]+/g, '_');
+    const cleanName = (appState.resumeData.header.name || 'whATSnext').trim().replace(/[^a-zA-Z0-9_-]+/g, '_');
     doc.save(`${cleanName}_Resume.pdf`);
     closePdfExportModal();
     showToast(`Downloaded ${paper.label} PDF resume`);
@@ -559,7 +559,7 @@ export function printResumeDialog() {
   appHooks.renderPreview();
 
   const originalTitle = document.title;
-  const cleanName = (appState.resumeData.header.name || 'HireMoKo').trim().replace(/[^a-zA-Z0-9_-]+/g, '_');
+  const cleanName = (appState.resumeData.header.name || 'whATSnext').trim().replace(/[^a-zA-Z0-9_-]+/g, '_');
   document.title = `${cleanName}_Resume`;
 
   showToast('Tip: Uncheck "Headers and footers" in print settings');
@@ -1009,7 +1009,7 @@ ${photoMimeDefault}  <Override PartName="/word/document.xml" ContentType="applic
 
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
-  const cleanName = (appState.resumeData.header.name || 'HireMoKo').trim().replace(/[^a-zA-Z0-9_-]+/g, '_');
+  const cleanName = (appState.resumeData.header.name || 'whATSnext').trim().replace(/[^a-zA-Z0-9_-]+/g, '_');
   a.href = url;
   a.download = `${cleanName}_Resume.docx`;
   document.body.appendChild(a);
